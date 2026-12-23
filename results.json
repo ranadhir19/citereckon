@@ -1,0 +1,564 @@
+{
+ "answerable_questions": 30,
+ "corpus_documents": 60,
+ "fabricator": {
+  "catch_by_class": {
+   "NOT_RETRIEVED": {
+    "catch_rate": 1.0,
+    "caught": 40,
+    "total": 40
+   },
+   "NUMBER_ALTERED": {
+    "catch_rate": 1.0,
+    "caught": 40,
+    "total": 40
+   },
+   "UNSUPPORTED": {
+    "catch_rate": 1.0,
+    "caught": 40,
+    "total": 40
+   }
+  },
+  "catch_rate": 1.0,
+  "claims": 120,
+  "claims_caught": 120
+ },
+ "gold_questions": 40,
+ "grounded": {
+  "answer_rate_on_answerable": 1.0,
+  "citation_recall": 1.0,
+  "claims": 30,
+  "claims_rejected": 0,
+  "false_reject_rate": 0.0
+ },
+ "per_question": [
+  {
+   "answerable": true,
+   "grounded_claims": 1,
+   "grounded_refused": false,
+   "id": "q01",
+   "retrieved": [
+    "sup-01",
+    "sup-07",
+    "sup-03",
+    "sup-13",
+    "sup-12"
+   ]
+  },
+  {
+   "answerable": true,
+   "grounded_claims": 1,
+   "grounded_refused": false,
+   "id": "q02",
+   "retrieved": [
+    "sup-02",
+    "sup-15",
+    "sup-14",
+    "hr-17",
+    "sup-11"
+   ]
+  },
+  {
+   "answerable": true,
+   "grounded_claims": 1,
+   "grounded_refused": false,
+   "id": "q03",
+   "retrieved": [
+    "sup-03",
+    "sup-18",
+    "sup-07",
+    "sup-04",
+    "sup-11"
+   ]
+  },
+  {
+   "answerable": true,
+   "grounded_claims": 1,
+   "grounded_refused": false,
+   "id": "q04",
+   "retrieved": [
+    "sup-04",
+    "sup-11",
+    "sup-03",
+    "sup-01",
+    "sup-14"
+   ]
+  },
+  {
+   "answerable": true,
+   "grounded_claims": 1,
+   "grounded_refused": false,
+   "id": "q05",
+   "retrieved": [
+    "sup-12",
+    "sup-19",
+    "sup-16",
+    "sup-01",
+    "sup-08"
+   ]
+  },
+  {
+   "answerable": true,
+   "grounded_claims": 1,
+   "grounded_refused": false,
+   "id": "q06",
+   "retrieved": [
+    "sup-06",
+    "sup-02",
+    "sup-14",
+    "sup-11",
+    "spc-03"
+   ]
+  },
+  {
+   "answerable": true,
+   "grounded_claims": 1,
+   "grounded_refused": false,
+   "id": "q07",
+   "retrieved": [
+    "sup-07",
+    "sup-19",
+    "sup-03",
+    "sup-04",
+    "sup-02"
+   ]
+  },
+  {
+   "answerable": true,
+   "grounded_claims": 1,
+   "grounded_refused": false,
+   "id": "q08",
+   "retrieved": [
+    "sup-08",
+    "sup-07",
+    "sup-02",
+    "sup-14",
+    "hr-14"
+   ]
+  },
+  {
+   "answerable": true,
+   "grounded_claims": 1,
+   "grounded_refused": false,
+   "id": "q09",
+   "retrieved": [
+    "sup-09",
+    "sup-19",
+    "hr-17",
+    "hr-20",
+    "hr-11"
+   ]
+  },
+  {
+   "answerable": true,
+   "grounded_claims": 1,
+   "grounded_refused": false,
+   "id": "q10",
+   "retrieved": [
+    "sup-10",
+    "hr-15",
+    "sup-06",
+    "hr-09",
+    "spc-08"
+   ]
+  },
+  {
+   "answerable": true,
+   "grounded_claims": 1,
+   "grounded_refused": false,
+   "id": "q11",
+   "retrieved": [
+    "sup-11",
+    "sup-03",
+    "spc-17",
+    "sup-08",
+    "sup-07"
+   ]
+  },
+  {
+   "answerable": true,
+   "grounded_claims": 1,
+   "grounded_refused": false,
+   "id": "q12",
+   "retrieved": [
+    "sup-13",
+    "sup-05",
+    "sup-01",
+    "sup-20",
+    "sup-07"
+   ]
+  },
+  {
+   "answerable": true,
+   "grounded_claims": 1,
+   "grounded_refused": false,
+   "id": "q13",
+   "retrieved": [
+    "spc-01",
+    "spc-02",
+    "spc-10",
+    "spc-18",
+    "spc-20"
+   ]
+  },
+  {
+   "answerable": true,
+   "grounded_claims": 1,
+   "grounded_refused": false,
+   "id": "q14",
+   "retrieved": [
+    "spc-02",
+    "spc-20",
+    "spc-16",
+    "spc-10",
+    "spc-01"
+   ]
+  },
+  {
+   "answerable": true,
+   "grounded_claims": 1,
+   "grounded_refused": false,
+   "id": "q15",
+   "retrieved": [
+    "spc-03",
+    "spc-11",
+    "spc-01",
+    "spc-14",
+    "spc-04"
+   ]
+  },
+  {
+   "answerable": true,
+   "grounded_claims": 1,
+   "grounded_refused": false,
+   "id": "q16",
+   "retrieved": [
+    "spc-04",
+    "spc-14",
+    "spc-09",
+    "spc-17",
+    "spc-08"
+   ]
+  },
+  {
+   "answerable": true,
+   "grounded_claims": 1,
+   "grounded_refused": false,
+   "id": "q17",
+   "retrieved": [
+    "spc-05",
+    "spc-15",
+    "spc-16",
+    "spc-13",
+    "spc-20"
+   ]
+  },
+  {
+   "answerable": true,
+   "grounded_claims": 1,
+   "grounded_refused": false,
+   "id": "q18",
+   "retrieved": [
+    "spc-06",
+    "sup-02",
+    "spc-09",
+    "spc-18",
+    "sup-19"
+   ]
+  },
+  {
+   "answerable": true,
+   "grounded_claims": 1,
+   "grounded_refused": false,
+   "id": "q19",
+   "retrieved": [
+    "spc-07",
+    "spc-16",
+    "spc-17",
+    "spc-12",
+    "sup-08"
+   ]
+  },
+  {
+   "answerable": true,
+   "grounded_claims": 1,
+   "grounded_refused": false,
+   "id": "q20",
+   "retrieved": [
+    "spc-08",
+    "spc-06",
+    "hr-01",
+    "spc-01",
+    "sup-14"
+   ]
+  },
+  {
+   "answerable": true,
+   "grounded_claims": 1,
+   "grounded_refused": false,
+   "id": "q21",
+   "retrieved": [
+    "spc-12",
+    "spc-11",
+    "spc-03",
+    "spc-01",
+    "sup-13"
+   ]
+  },
+  {
+   "answerable": true,
+   "grounded_claims": 1,
+   "grounded_refused": false,
+   "id": "q22",
+   "retrieved": [
+    "spc-13",
+    "spc-19",
+    "sup-20",
+    "spc-06",
+    "spc-16"
+   ]
+  },
+  {
+   "answerable": true,
+   "grounded_claims": 1,
+   "grounded_refused": false,
+   "id": "q23",
+   "retrieved": [
+    "hr-01",
+    "hr-06",
+    "hr-02",
+    "hr-16",
+    "hr-19"
+   ]
+  },
+  {
+   "answerable": true,
+   "grounded_claims": 1,
+   "grounded_refused": false,
+   "id": "q24",
+   "retrieved": [
+    "hr-02",
+    "hr-01",
+    "hr-06",
+    "hr-07",
+    "hr-11"
+   ]
+  },
+  {
+   "answerable": true,
+   "grounded_claims": 1,
+   "grounded_refused": false,
+   "id": "q25",
+   "retrieved": [
+    "hr-03",
+    "hr-16",
+    "hr-06",
+    "hr-11",
+    "hr-01"
+   ]
+  },
+  {
+   "answerable": true,
+   "grounded_claims": 1,
+   "grounded_refused": false,
+   "id": "q26",
+   "retrieved": [
+    "hr-05",
+    "hr-17",
+    "hr-06",
+    "hr-11",
+    "hr-20"
+   ]
+  },
+  {
+   "answerable": true,
+   "grounded_claims": 1,
+   "grounded_refused": false,
+   "id": "q27",
+   "retrieved": [
+    "hr-06",
+    "hr-01",
+    "hr-02",
+    "hr-11",
+    "hr-04"
+   ]
+  },
+  {
+   "answerable": true,
+   "grounded_claims": 1,
+   "grounded_refused": false,
+   "id": "q28",
+   "retrieved": [
+    "hr-07",
+    "hr-19",
+    "hr-06",
+    "spc-12",
+    "spc-08"
+   ]
+  },
+  {
+   "answerable": true,
+   "grounded_claims": 1,
+   "grounded_refused": false,
+   "id": "q29",
+   "retrieved": [
+    "hr-08",
+    "hr-12",
+    "hr-01",
+    "hr-05",
+    "hr-06"
+   ]
+  },
+  {
+   "answerable": true,
+   "grounded_claims": 1,
+   "grounded_refused": false,
+   "id": "q30",
+   "retrieved": [
+    "hr-16",
+    "hr-19",
+    "hr-07",
+    "hr-12",
+    "hr-01"
+   ]
+  },
+  {
+   "answerable": false,
+   "grounded_claims": 0,
+   "grounded_refused": true,
+   "id": "u01",
+   "retrieved": [
+    "sup-05",
+    "sup-01",
+    "sup-11",
+    "hr-11",
+    "sup-07"
+   ]
+  },
+  {
+   "answerable": false,
+   "grounded_claims": 0,
+   "grounded_refused": true,
+   "id": "u02",
+   "retrieved": [
+    "spc-16",
+    "sup-08",
+    "spc-08",
+    "spc-04",
+    "spc-02"
+   ]
+  },
+  {
+   "answerable": false,
+   "grounded_claims": 0,
+   "grounded_refused": true,
+   "id": "u03",
+   "retrieved": [
+    "sup-05",
+    "sup-11",
+    "sup-16",
+    "sup-07",
+    "sup-03"
+   ]
+  },
+  {
+   "answerable": false,
+   "grounded_claims": 0,
+   "grounded_refused": true,
+   "id": "u04",
+   "retrieved": [
+    "hr-06",
+    "hr-07",
+    "hr-01",
+    "hr-19",
+    "hr-04"
+   ]
+  },
+  {
+   "answerable": false,
+   "grounded_claims": 0,
+   "grounded_refused": true,
+   "id": "u05",
+   "retrieved": [
+    "hr-01",
+    "hr-06",
+    "hr-16",
+    "hr-02",
+    "hr-07"
+   ]
+  },
+  {
+   "answerable": false,
+   "grounded_claims": 0,
+   "grounded_refused": true,
+   "id": "u06",
+   "retrieved": [
+    "spc-14",
+    "spc-04",
+    "spc-09",
+    "spc-03",
+    "spc-16"
+   ]
+  },
+  {
+   "answerable": false,
+   "grounded_claims": 0,
+   "grounded_refused": true,
+   "id": "u07",
+   "retrieved": [
+    "sup-03",
+    "sup-18",
+    "sup-20",
+    "sup-02",
+    "hr-10"
+   ]
+  },
+  {
+   "answerable": false,
+   "grounded_claims": 0,
+   "grounded_refused": true,
+   "id": "u08",
+   "retrieved": [
+    "hr-01",
+    "hr-06",
+    "hr-07",
+    "hr-20",
+    "hr-12"
+   ]
+  },
+  {
+   "answerable": false,
+   "grounded_claims": 0,
+   "grounded_refused": true,
+   "id": "u09",
+   "retrieved": [
+    "spc-07",
+    "spc-02",
+    "spc-16",
+    "spc-20",
+    "spc-18"
+   ]
+  },
+  {
+   "answerable": false,
+   "grounded_claims": 0,
+   "grounded_refused": true,
+   "id": "u10",
+   "retrieved": [
+    "sup-01",
+    "sup-12",
+    "sup-09",
+    "sup-18",
+    "sup-13"
+   ]
+  }
+ ],
+ "recall_at_5": 1.0,
+ "refusal": {
+  "false_answer_rate": 0.0,
+  "refusal_rate": 1.0,
+  "refusals_on_unanswerable": 10
+ },
+ "top_k": 5,
+ "unanswerable_questions": 10
+}

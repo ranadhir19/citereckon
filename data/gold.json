@@ -1,0 +1,305 @@
+{
+ "description": "Gold question set for the CiteReckon corpus. answerable=false marks the deliberately unanswerable slice: the corpus cannot support an answer, so the correct behaviour is refusal.",
+ "questions": [
+  {
+   "answerable": true,
+   "gold": [
+    "sup-01"
+   ],
+   "id": "q01",
+   "question": "How long is the parts warranty on the AeroDry dishwasher?"
+  },
+  {
+   "answerable": true,
+   "gold": [
+    "sup-02"
+   ],
+   "id": "q02",
+   "question": "Within how many days can a Helios appliance be returned for a full refund?"
+  },
+  {
+   "answerable": true,
+   "gold": [
+    "sup-03"
+   ],
+   "id": "q03",
+   "question": "How long is the compressor warranty on the ChillBox refrigerator?"
+  },
+  {
+   "answerable": true,
+   "gold": [
+    "sup-04"
+   ],
+   "id": "q04",
+   "question": "What does a standard out-of-warranty repair visit cost at Helios?"
+  },
+  {
+   "answerable": true,
+   "gold": [
+    "sup-12"
+   ],
+   "id": "q05",
+   "question": "What does error code E24 mean on an AeroDry dishwasher?"
+  },
+  {
+   "answerable": true,
+   "gold": [
+    "sup-06"
+   ],
+   "id": "q06",
+   "question": "How much does express delivery cost at Helios Home?"
+  },
+  {
+   "answerable": true,
+   "gold": [
+    "sup-07"
+   ],
+   "id": "q07",
+   "question": "How long is the drum motor warranty on the PureFlow washing machine?"
+  },
+  {
+   "answerable": true,
+   "gold": [
+    "sup-08"
+   ],
+   "id": "q08",
+   "question": "How much does installation of a washing machine cost at Helios?"
+  },
+  {
+   "answerable": true,
+   "gold": [
+    "sup-09"
+   ],
+   "id": "q09",
+   "question": "How often must the AirNest purifier filter be replaced?"
+  },
+  {
+   "answerable": true,
+   "gold": [
+    "sup-10"
+   ],
+   "id": "q10",
+   "question": "How many minutes does descaling the BrewMaster coffee maker take?"
+  },
+  {
+   "answerable": true,
+   "gold": [
+    "sup-11"
+   ],
+   "id": "q11",
+   "question": "What does the Premium extended warranty plan cost for a refrigerator?"
+  },
+  {
+   "answerable": true,
+   "gold": [
+    "sup-13"
+   ],
+   "id": "q12",
+   "question": "How long are spare parts stocked after a Helios model is discontinued?"
+  },
+  {
+   "answerable": true,
+   "gold": [
+    "spc-01"
+   ],
+   "id": "q13",
+   "question": "What is the annual durability figure for Vertex Object Store?"
+  },
+  {
+   "answerable": true,
+   "gold": [
+    "spc-02"
+   ],
+   "id": "q14",
+   "question": "What does the Archive tier of Vertex Object Store cost per gigabyte per month?"
+  },
+  {
+   "answerable": true,
+   "gold": [
+    "spc-03"
+   ],
+   "id": "q15",
+   "question": "Up to how many kilobytes can a single Vertex Queue message be?"
+  },
+  {
+   "answerable": true,
+   "gold": [
+    "spc-04"
+   ],
+   "id": "q16",
+   "question": "Which programming language runtimes does Vertex Functions support?"
+  },
+  {
+   "answerable": true,
+   "gold": [
+    "spc-05"
+   ],
+   "id": "q17",
+   "question": "How long is Vertex Metrics data retained at full resolution?"
+  },
+  {
+   "answerable": true,
+   "gold": [
+    "spc-06"
+   ],
+   "id": "q18",
+   "question": "What HTTP status does the Vertex API return for rate limit errors?"
+  },
+  {
+   "answerable": true,
+   "gold": [
+    "spc-07"
+   ],
+   "id": "q19",
+   "question": "Which Vertex services does the Sydney region support?"
+  },
+  {
+   "answerable": true,
+   "gold": [
+    "spc-08"
+   ],
+   "id": "q20",
+   "question": "What discount applies to annual prepayment of Vertex reserved capacity?"
+  },
+  {
+   "answerable": true,
+   "gold": [
+    "spc-12"
+   ],
+   "id": "q21",
+   "question": "What is the monthly availability SLA for Vertex Queue?"
+  },
+  {
+   "answerable": true,
+   "gold": [
+    "spc-13"
+   ],
+   "id": "q22",
+   "question": "How often are customer-managed keys rotated in Vertex?"
+  },
+  {
+   "answerable": true,
+   "gold": [
+    "hr-01"
+   ],
+   "id": "q23",
+   "question": "How many days of paid annual leave do Meridian Freight employees receive?"
+  },
+  {
+   "answerable": true,
+   "gold": [
+    "hr-02"
+   ],
+   "id": "q24",
+   "question": "When is a medical certificate required for sick leave at Meridian Freight?"
+  },
+  {
+   "answerable": true,
+   "gold": [
+    "hr-03"
+   ],
+   "id": "q25",
+   "question": "How long is the probation period for new Meridian Freight employees?"
+  },
+  {
+   "answerable": true,
+   "gold": [
+    "hr-05"
+   ],
+   "id": "q26",
+   "question": "How many days per week may Meridian office employees work from home?"
+  },
+  {
+   "answerable": true,
+   "gold": [
+    "hr-06"
+   ],
+   "id": "q27",
+   "question": "How many weeks of paid parental leave does the primary caregiver receive at Meridian?"
+  },
+  {
+   "answerable": true,
+   "gold": [
+    "hr-07"
+   ],
+   "id": "q28",
+   "question": "What percentage of salary does Meridian contribute to the pension when the employee contributes 4 percent?"
+  },
+  {
+   "answerable": true,
+   "gold": [
+    "hr-08"
+   ],
+   "id": "q29",
+   "question": "Up to how much per night are hotel stays reimbursed for Meridian business travel?"
+  },
+  {
+   "answerable": true,
+   "gold": [
+    "hr-16"
+   ],
+   "id": "q30",
+   "question": "How much is the Meridian employee referral bonus?"
+  },
+  {
+   "answerable": false,
+   "gold": [],
+   "id": "u01",
+   "question": "What is the warranty period for Helios solar panels?"
+  },
+  {
+   "answerable": false,
+   "gold": [],
+   "id": "u02",
+   "question": "Does Vertex Cloud offer a blockchain node service, and what does it cost per month?"
+  },
+  {
+   "answerable": false,
+   "gold": [],
+   "id": "u03",
+   "question": "How much does the extended warranty for the HeatWave oven cost per year?"
+  },
+  {
+   "answerable": false,
+   "gold": [],
+   "id": "u04",
+   "question": "What is the salary band for a Meridian Freight depot supervisor?"
+  },
+  {
+   "answerable": false,
+   "gold": [],
+   "id": "u05",
+   "question": "How many days of compassionate leave do Meridian Freight employees receive after a death in the family?"
+  },
+  {
+   "answerable": false,
+   "gold": [],
+   "id": "u06",
+   "question": "What is the maximum deployment package size for a Vertex Function uploaded through the web console?"
+  },
+  {
+   "answerable": false,
+   "gold": [],
+   "id": "u07",
+   "question": "Does the ChillBox refrigerator come in a stainless steel finish, and what colours are available?"
+  },
+  {
+   "answerable": false,
+   "gold": [],
+   "id": "u08",
+   "question": "What is the interest rate on the Meridian Freight employee loan scheme?"
+  },
+  {
+   "answerable": false,
+   "gold": [],
+   "id": "u09",
+   "question": "How much does Vertex charge per gigabyte for Object Store request operations in the Sydney region?"
+  },
+  {
+   "answerable": false,
+   "gold": [],
+   "id": "u10",
+   "question": "What is the decibel rating of the AeroDry dishwasher in eco mode?"
+  }
+ ]
+}
